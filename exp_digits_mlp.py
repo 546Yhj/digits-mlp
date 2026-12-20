@@ -3,7 +3,7 @@
 深度学习课程设计实验：基于多层感知机(MLP)的手写数字识别
 数据集：scikit-learn 自带 digits（1797 张 8x8 灰度图像，10 类）
 对比：逻辑回归基线 / 不同结构 MLP / 激活函数消融 / 正则化消融
-所有指标均由本脚本在本地真实训练后计算，结果保存到 metrics_results.json
+实验结果保存到 metrics_results.json
 """
 import json
 import numpy as np
