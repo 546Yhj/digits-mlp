@@ -1,0 +1,84 @@
+{
+  "dataset": {
+    "n_train": 1257,
+    "n_test": 540,
+    "n_classes": 10,
+    "image_size": "8x8"
+  },
+  "model_comparison": [
+    {
+      "name": "逻辑回归(基线)",
+      "accuracy": 0.9815,
+      "precision_macro": 0.9816,
+      "recall_macro": 0.9814,
+      "f1_macro": 0.9814
+    },
+    {
+      "name": "MLP 单隐层(128)",
+      "accuracy": 0.9778,
+      "precision_macro": 0.9783,
+      "recall_macro": 0.9776,
+      "f1_macro": 0.9777
+    },
+    {
+      "name": "MLP 双隐层(128,64)",
+      "accuracy": 0.9852,
+      "precision_macro": 0.9853,
+      "recall_macro": 0.985,
+      "f1_macro": 0.9851
+    },
+    {
+      "name": "MLP 双隐层(256,128)",
+      "accuracy": 0.9796,
+      "precision_macro": 0.9798,
+      "recall_macro": 0.9794,
+      "f1_macro": 0.9795
+    }
+  ],
+  "activation_ablation": [
+    {
+      "name": "relu",
+      "accuracy": 0.9741,
+      "precision_macro": 0.9745,
+      "recall_macro": 0.9737,
+      "f1_macro": 0.9738
+    },
+    {
+      "name": "tanh",
+      "accuracy": 0.9759,
+      "precision_macro": 0.9762,
+      "recall_macro": 0.9755,
+      "f1_macro": 0.9756
+    },
+    {
+      "name": "logistic",
+      "accuracy": 0.9704,
+      "precision_macro": 0.9706,
+      "recall_macro": 0.9701,
+      "f1_macro": 0.9702
+    }
+  ],
+  "regularization_ablation": [
+    {
+      "name": "alpha=0.0001",
+      "accuracy": 0.9741,
+      "precision_macro": 0.9745,
+      "recall_macro": 0.9737,
+      "f1_macro": 0.9738
+    },
+    {
+      "name": "alpha=0.001",
+      "accuracy": 0.9741,
+      "precision_macro": 0.9745,
+      "recall_macro": 0.9737,
+      "f1_macro": 0.9738
+    },
+    {
+      "name": "alpha=0.1",
+      "accuracy": 0.9852,
+      "precision_macro": 0.9853,
+      "recall_macro": 0.985,
+      "f1_macro": 0.9851
+    }
+  ]
+}
